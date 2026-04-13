@@ -1,0 +1,79 @@
+body {
+    font-family: Arial;
+    background: url(https://images.openai.com/static-rsc-4/Sp9VSCxLLxsblKUfLCn7gXivmhEoeF6JtmGrMzHdurAW_-Ujezf1bIP8BSwUw8BbKA8jAQW7yZKY6OQgYGeY6e9-UV8y1zm19exVcDuS4iHMnIBu124mav1jIvL0qVVL6VWs9ILXjGG2XRfciEED6ARkuT8EUExOQp9RN6YIAcg?purpose=inline);
+    margin: 0;
+    padding: 10px;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 75px;
+    
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+    width: 80%;
+}
+
+button {
+    background: #4facfe;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid gray;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Chatbot */
+#chatbox {
+    position: fixed;
+    bottom: 100px;
+    right: 100px;
+    width: 300px;
+    background: white;
+    border: 10px solid #ffffff;
+
+
+}
+
+a {
+    display: inline-block;
+    background-color: #061f4a;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 150px;
+    margin: 10px;
+    border-radius: 60px;
+    text-align: center;
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+a:hover {
+    background-color: #4facfe;
+}

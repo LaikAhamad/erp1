@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Students</h1>
+    <a href="/add">Add Student</a>
+
+    <table>
+        <tr>
+            <th>ID</th><th>Name</th><th>Email</th><th>Course</th><th>Marks</th><th>Action</th>
+        </tr>
+
+        {% for s in students %}
+        <tr>
+            <td>{{s[0]}}</td>
+            <td>{{s[1]}}</td>
+            <td>{{s[2]}}</td>
+            <td>{{s[3]}}</td>
+            <td>{{s[4]}}</td>
+            <td>
+                <a href="/edit/{{s[0]}}">Edit</a>
+                <a href="/delete/{{s[0]}}">Delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+
+</body>
+</html>

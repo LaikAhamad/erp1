@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College ERP</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>College ERP System</h1>
+    <a href="/students">View Students</a> 
+    <a href="/add">Add Student</a>
+</div>
+
+<!-- Chatbot -->
+<div id="chatbox">
+    <h3>Chatbot</h3>
+    <div id="messages"></div>
+    <input type="text" id="msg">
+    <button onclick="sendMsg()">Send</button>
+</div>
+
+<script>
+function sendMsg() {
+    let msg = document.getElementById("msg").value;
+
+    fetch('/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({message: msg})
+    })
+    .then(res => res.json())
+    .then(data => {
+        document.getElementById("messages").innerHTML += 
+        "<p><b>You:</b> " + msg + "</p>";
+        document.getElementById("messages").innerHTML += 
+        "<p><b>Bot:</b> " + data.reply + "</p>";
+    });
+}
+</script>
+
+</body>
+</html>
